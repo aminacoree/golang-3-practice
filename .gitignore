@@ -1,0 +1,37 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries and coverage
+*.test
+*.out
+coverage.out
+coverage.txt
+
+# Go workspace
+bin/
+dist/
+
+# Go modules cache (if kept inside project)
+pkg/
+
+# Vendor (ignore only if you do NOT commit dependencies)
+# vendor/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
